@@ -1,0 +1,16 @@
+========================================================================
+PAITITI GO — CARPETA DE ASSETS OFICIALES (/public/assets/)
+Devlogueando Studios · Unreal Engine 5.8
+========================================================================
+
+Archivos integrados actualmente y detectados automáticamente:
+
+1. logo.jpeg                -> Logo oficial esculpido de PAITITI GO
+2. trailer.mp4              -> Video publicitario oficial en MP4
+3. menu.png                 -> Captura WebUI Menú & Guardián Paladín 3D
+4. cap1.png                 -> Captura 01 (Dosel Amazónico y Cordillera)
+5. cap2.png                 -> Captura 02 (Recinto de Columnas Monolíticas)
+6. cap3.png                 -> Captura 03 (Ribera Turquesa y Pórtico Lítico)
+7. cap4.png                 -> Captura 04 (Cascada Sagrada y Puente de Pilares)
+8. cap5.png                 -> Captura 05 (Cartografía Aérea de Paititi)
+9. PaititiGO_PressKit.zip   -> Opcional (si aún no está, el sitio genera el Dossier Oficial al instante)

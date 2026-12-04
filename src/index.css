@@ -1,0 +1,204 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Cinzel Decorative', Georgia, serif;
+  --font-sans: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+
+  --color-abyss: #030906;
+  --color-emerald-deep: #081711;
+  --color-inca-gold: #E5B84B;
+  --color-inca-bright: #FFE27A;
+  --color-biolume: #22C55E;
+  --color-eclipse-violet: #A855F7;
+}
+
+@layer base {
+  html {
+    background-color: #030906;
+    color: #f5efe0;
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+  }
+
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+
+  @media (pointer: fine) {
+    body.custom-cursor-active,
+    body.custom-cursor-active a,
+    body.custom-cursor-active button,
+    body.custom-cursor-active [role="button"] {
+      cursor: none;
+    }
+  }
+}
+
+/* Scrollbar Místico Dorado */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #030906;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #e5b84b 0%, #22c55e 50%, #a855f7 100%);
+  border-radius: 999px;
+}
+
+/* Tipografía Monumental */
+.font-display-inca {
+  font-family: 'Cinzel Decorative', Georgia, serif;
+}
+
+.font-hud {
+  font-family: 'Space Grotesk', sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Oro Líquido Inca */
+.text-liquid-gold {
+  background: linear-gradient(
+    135deg,
+    #fff6c9 0%,
+    #ffe27a 25%,
+    #e5b84b 52%,
+    #9e6e18 78%,
+    #ffe27a 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Consola HUD Táctica Glassmorphism */
+.hud-panel {
+  background: linear-gradient(
+    155deg,
+    rgba(8, 23, 17, 0.82) 0%,
+    rgba(3, 9, 6, 0.9) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(229, 184, 75, 0.24);
+  box-shadow:
+    0 24px 60px -15px rgba(0, 0, 0, 0.85),
+    inset 0 1px 0 0 rgba(255, 226, 122, 0.16);
+}
+
+.hud-panel-emerald {
+  background: linear-gradient(
+    155deg,
+    rgba(8, 28, 19, 0.78) 0%,
+    rgba(3, 9, 6, 0.92) 100%
+  );
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(34, 197, 94, 0.25);
+}
+
+/* Bordes de energía animada en botones magnéticos */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spin-reverse-slow {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes pulse-halo {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.68;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+}
+
+@keyframes float-zero-g {
+  0%,
+  100% {
+    transform: translate3d(0, 0px, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0) rotate(2deg);
+  }
+}
+
+@keyframes scanline-sweep {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(400%);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 28s linear infinite;
+}
+
+.animate-spin-reverse-slow {
+  animation: spin-reverse-slow 20s linear infinite;
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 30s linear infinite;
+  will-change: transform;
+}
+
+.animate-pulse-halo {
+  animation: pulse-halo 4.5s ease-in-out infinite;
+}
+
+.animate-float-relic {
+  animation: float-zero-g 4.2s ease-in-out infinite;
+}
+
+/* Textura sutil de grano cinematográfico y líneas líticas */
+.stone-grid-overlay {
+  background-image:
+    linear-gradient(to right, rgba(229, 184, 75, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(229, 184, 75, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Perspectiva 3D para las Puertas Monolíticas del Portal */
+.portal-perspective {
+  perspective: 1800px;
+  transform-style: preserve-3d;
+}
